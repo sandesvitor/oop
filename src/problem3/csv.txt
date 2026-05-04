@@ -1,0 +1,2 @@
+Total Revenue,Sales Count,Average Sale Value,Top Seller
+2750.0,12,229.16666666666666,Maria

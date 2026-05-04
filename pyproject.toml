@@ -1,0 +1,13 @@
+[project]
+name = "oop"
+version = "1.0.0"
+description = "SOLID principles and design patterns practice — Python implementations"
+requires-python = ">=3.10"
+authors = [{ name = "Vitor Sandes" }]
+# No runtime dependencies — every problem uses only the standard library.
+dependencies = []
+
+[tool.pyright]
+include = ["src/**/*.py"]
+pythonVersion = "3.10"
+typeCheckingMode = "basic"

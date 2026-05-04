@@ -1,0 +1,29 @@
+{
+  "name": "oop",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "1": "tsc && node dist/problem1/main.js",
+    "2": "tsc && node dist/problem2/main.js",
+    "3": "tsc && node dist/problem3/main.js",
+    "4": "tsc && node dist/problem4/main.js",
+    "5": "tsc && node dist/problem5/main.js",
+    "6": "tsc && node dist/problem6/main.js",
+    "1py": "python3 src/problem1/main.py",
+    "2py": "python3 src/problem2/main.py",
+    "3py": "python3 src/problem3/main.py",
+    "4py": "python3 src/problem4/main.py",
+    "5py": "python3 src/problem5/main.py",
+    "6py": "python3 src/problem6/main.py",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^6.0.3"
+  }
+}
